@@ -6,7 +6,8 @@
 <title>Advisory Committee — Folk Heritage</title>
 <meta name="description" content="The Advisory Committee of the Folk Heritage Museum, strategic guidance on heritage preservation, financial sustainability and resource mobilization, Kawajangsa, Thimphu.">
 <link rel="icon" type="image/png" href="assets/image/site%20icon.png">
-<link rel="stylesheet" href="styles.css?v=100">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=103">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -18,7 +19,16 @@
         <img class="logo-mark" src="assets/image/logo.png" alt="" width="68" height="68">
       </a>
       <nav class="nav-main" aria-label="Primary">
-      <a class="nav-link" href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-link nav-trigger" aria-haspopup="true">Home<span class="nav-caret" aria-hidden="true"></span></button>
+        <div class="nav-dropdown-menu">
+          <div class="nav-dropdown-menu-inner">
+            <a href="index.html">Homepage 1 · Tarayana fonts</a>
+            <a href="index-2.html">Homepage 2 · Cormorant</a>
+            <a href="index-3.html">Homepage 3 · Marcellus</a>
+          </div>
+        </div>
+      </div>
       <a class="nav-link" href="specials.html">Specials</a>
       <a class="nav-link" href="treasures.html">Treasures</a>
       <div class="nav-dropdown">
@@ -52,7 +62,16 @@
   </div>
   <nav class="nav-mobile" aria-label="Mobile">
     <img class="nav-mobile-logo" src="assets/image/logo.png" alt="Folk Heritage" width="56" height="56">
-    <a href="index.html">Home</a>
+    <div class="nav-mobile-group">
+      <button type="button" class="nav-mobile-toggle" aria-expanded="false" aria-controls="mobileHomeMenu">Home<span class="nav-mobile-caret" aria-hidden="true"></span></button>
+      <div class="nav-mobile-submenu" id="mobileHomeMenu">
+        <div class="nav-mobile-submenu-inner">
+          <a href="index.html">Homepage 1 · Tarayana fonts</a>
+          <a href="index-2.html">Homepage 2 · Cormorant</a>
+          <a href="index-3.html">Homepage 3 · Marcellus</a>
+        </div>
+      </div>
+    </div>
     <a href="specials.html">Specials</a>
     <a href="treasures.html">Treasures</a>
     <div class="nav-mobile-group">

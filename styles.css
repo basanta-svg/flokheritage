@@ -18,8 +18,9 @@
   --white-70: rgba(255, 255, 255, 0.7);
 
   --font-display: Arial, sans-serif;
-  --font-body: Cambria, sans-serif;
+  --font-body: Cambria, Georgia, serif;
   --font-ui: "Open Sans", sans-serif;
+  --font-accent: "Yeseva One", Cambria, serif;
 
   --section-pad: clamp(56px, 7vw, 104px);
   --gutter: clamp(24px, 5vw, 64px);
@@ -852,8 +853,8 @@ h1, h2, h3, h4 {
 
 /* ---------- Home hero intro (title + info block + banner photo) ---------- */
 .hero-intro {
-  padding-top: clamp(120px, 15vw, 172px);
-  padding-bottom: clamp(16px, 2vw, 28px);
+  padding-top: clamp(112px, 10vw, 128px);
+  padding-bottom: clamp(12px, 1.5vw, 20px);
 }
 .hero-intro-top {
   display: flex;
@@ -883,6 +884,8 @@ h1, h2, h3, h4 {
 .hero-reveal {
   position: relative;
   height: 320vh;
+  /* pull up into the empty space left by centring the photo below */
+  margin-top: calc((min(80vh, 760px) - 100svh) / 2);
 }
 .hero-reveal-sticky {
   position: sticky;
@@ -1212,10 +1215,12 @@ h1, h2, h3, h4 {
 
 /* Interior page header (non-home) */
 .page-header {
-  padding-top: clamp(150px, 20vw, 220px);
-  padding-bottom: var(--section-pad);
+  padding-top: clamp(120px, 11vw, 136px);
+  padding-bottom: clamp(20px, 2.5vw, 32px);
 }
 .page-header .h-display { max-width: none; }
+/* Smaller gap between the page title and the first section */
+.page-header + .section { padding-top: clamp(28px, 3.5vw, 48px); }
 
 /* ---------- Cards ---------- */
 .card {
@@ -3173,3 +3178,4 @@ html.lb-open { overflow: hidden; }
 
 /* Fonts matched to tarayanafoundation.org: menu and buttons */
 .site-header a, .site-header button, .nav-mobile a, .nav-mobile button, .nav-mobile-submenu a, [class^="btn-"] { font-family: var(--font-ui); }
+.stat-value, .jakar-stat-value { font-family: var(--font-accent); }
