@@ -160,11 +160,71 @@
     if (Math.abs(dx) > 50) show(gIndex + (dx < 0 ? 1 : -1));
   }, { passive: true });
 
+  function mouseGallery(box, track, imgs) {
+    var startX = null;
+    var startIndex = 0;
+    var dragged = false;
+    var snapTimer = null;
+
+    function index() { return Math.round(track.scrollLeft / track.clientWidth); }
+
+    track.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return; /* touch already swipes natively */
+      e.preventDefault(); /* stops the browser dragging a ghost copy of the image */
+      clearTimeout(snapTimer);
+      startX = e.clientX;
+      startIndex = index();
+      dragged = false;
+    });
+
+    track.addEventListener('pointermove', function (e) {
+      if (startX === null) return;
+      var dx = e.clientX - startX;
+      if (!dragged) {
+        if (Math.abs(dx) < 6) return;
+        dragged = true;
+        track.setPointerCapture(e.pointerId);
+        track.classList.add('is-dragging');
+        track.style.scrollSnapType = 'none';
+      }
+      track.scrollLeft = startIndex * track.clientWidth - dx;
+    });
+
+    function release(e) {
+      if (startX === null) return;
+      var dx = e.clientX - startX;
+      startX = null;
+      if (!dragged) return;
+      var target = startIndex + (Math.abs(dx) > 50 ? (dx < 0 ? 1 : -1) : 0);
+      target = Math.max(0, Math.min(imgs.length - 1, target));
+      track.classList.remove('is-dragging');
+      track.scrollTo({ left: target * track.clientWidth, behavior: reduceMotion ? 'auto' : 'smooth' });
+      snapTimer = setTimeout(function () { track.style.scrollSnapType = ''; }, 600);
+    }
+    track.addEventListener('pointerup', release);
+    track.addEventListener('pointercancel', release);
+
+    imgs.forEach(function (img, i) {
+      img.addEventListener('click', function () {
+        if (!dragged) openLightbox(box, i, track);
+      });
+    });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); openLightbox(box, index(), track); }
+    });
+  }
+
   /* every treasure photo opens the lightbox: click the photo, or use its "View full size" button */
   [].forEach.call(boxes, function (box) {
     var media = box.querySelector('.modal-media');
     if (!media) return;
     var imgs = [].slice.call(media.querySelectorAll('img'));
+
+    /* gallery sliders have no corner button: drag with the mouse, click to view in full */
+    if (media.classList.contains('gallery-slider')) {
+      mouseGallery(box, media.querySelector('.slider-track'), imgs);
+      return;
+    }
 
     var expand = document.createElement('button');
     expand.type = 'button';

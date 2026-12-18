@@ -1,20 +1,4 @@
-/* Homepage variants: font pairings for index-2.html and index-3.html, shown with the Home dropdown */
-
-/* Homepage 2: Cormorant Garamond headings, Source Sans 3 text */
-body.home-2 {
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-body: "Source Sans 3", Arial, sans-serif;
-  --font-ui: "Source Sans 3", Arial, sans-serif;
-  --font-accent: "Cormorant Garamond", Georgia, serif;
-  --explore-font-display: var(--font-display);
-  --explore-font-caption: var(--font-body);
-  font-size: 17px;
-}
-/* Cormorant runs small, so headings are sized up */
-body.home-2 .h-display { font-size: clamp(36px, 5.4vw, 58px); }
-body.home-2 .h-xl { font-size: clamp(31px, 4vw, 46px); }
-body.home-2 .h-lg { font-size: clamp(25px, 2.7vw, 34px); }
-body.home-2 .h-md { font-size: clamp(21px, 1.8vw, 25px); }
+/* Homepage variants: font pairing for index-3.html (the others use styles.css), shown with the Home dropdown */
 
 /* Homepage 3: Marcellus headings, Mulish text */
 body.home-3 {
@@ -28,28 +12,14 @@ body.home-3 {
 /* Marcellus has one weight; stop the browser faking bold */
 body.home-3 :is(h1, h2, h3, h4, .giant-type, .stat-value, .jakar-stat-value) { font-weight: 400; }
 
-body.home-2 svg g[font-family], body.home-3 svg g[font-family] { font-family: var(--font-body); }
+body.home-3 svg g[font-family] { font-family: var(--font-body); }
 
 /* Homepages: menu bar lines up with the edges of the title, photo and sections */
 .site-header .nav-bar { max-width: none; }
 
-/* Homepage 1: fonts, weights and menu lettering as on tarayanafoundation.org */
-body.home-1 {
-  --font-display: Arial, sans-serif;
-  --font-body: Cambria, sans-serif;
-  --font-ui: "Open Sans", sans-serif;
-  --font-accent: "Open Sans", sans-serif;
-  --explore-font-display: var(--font-display);
-  --explore-font-caption: var(--font-body);
-  font-weight: 400;
-  font-size: 16px;
-}
-body.home-1 :is(h1, h2, h3, h4, .giant-type) { font-weight: 400; }
-body.home-1 :is(.stat-value, .jakar-stat-value) { font-weight: 600; }
-body.home-1 :is(.nav-main .nav-link, .nav-dropdown-menu-inner a, .nav-mobile a, .nav-mobile button) {
-  font-weight: 600;
-  font-size: 15px;
-  letter-spacing: normal;
-  text-transform: capitalize;
-}
-body.home-1 svg g[font-family] { font-family: var(--font-body); }
+/* keep Homepage 3 at its own sizes */
+body.home-3 .h-display { font-size: clamp(30px, 4.6vw, 48px); }
+body.home-3 .h-xl { font-size: clamp(26px, 3.4vw, 38px); }
+body.home-3 .h-lg { font-size: clamp(21px, 2.2vw, 28px); }
+body.home-3 .h-md { font-size: clamp(18px, 1.5vw, 21px); }
+

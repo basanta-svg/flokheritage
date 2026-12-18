@@ -8,8 +8,10 @@
   <meta name="description"
     content="The middle floor (Barthog) of the Folk Heritage manor, wine and spirit containers, butter and cheese vessels, and a sacred grain vault of red rice, Kawajangsa, Thimphu.">
   <link rel="icon" type="image/png" href="assets/image/site%20icon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Yeseva+One&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=103">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=125">
 </head>
 
 <body>
@@ -115,13 +117,23 @@
       <h1 class="h-display">Middle Floor</h1>
     </header>
 
-    <!-- Hero image, framed rather than full-viewport -->
-    <div class="wrap">
-      <figure class="floor-hero frame-img">
-        <img src="assets/image/middke%20floor.jpg" alt="Middle floor storeroom of the Folk Heritage manor"
-          loading="lazy">
-      </figure>
+  <!-- Photo gallery -->
+  <div class="wrap">
+    <div class="gallery-box floor-hero-gallery" data-title="The Middle Floor">
+      <div class="modal-media treasure-slider gallery-slider" role="region" aria-roledescription="carousel" aria-label="Photos of the middle floor of the manor">
+        <ul class="slider-track" tabindex="0">
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4"><img src="assets/image/middke%20floor.jpg" alt="Middle Floor" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4"><img src="assets/image/DSC_0262.jpg" alt="Middle Floor" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4"><img src="assets/image/img-4253-1.jpg" alt="Middle Floor" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4"><img src="assets/image/types-of-ara-container.jpg" alt="Middle Floor" loading="lazy"></li>
+        </ul>
+        <button type="button" class="slider-btn slider-prev" aria-label="Previous photo"><span aria-hidden="true">&lsaquo;</span></button>
+        <button type="button" class="slider-btn slider-next" aria-label="Next photo"><span aria-hidden="true">&rsaquo;</span></button>
+        <p class="slider-count" aria-live="polite">1 / 4</p>
+        <div class="slider-dots"><button type="button" class="slider-dot" aria-label="Show photo 1"></button><button type="button" class="slider-dot" aria-label="Show photo 2"></button><button type="button" class="slider-dot" aria-label="Show photo 3"></button><button type="button" class="slider-dot" aria-label="Show photo 4"></button></div>
+      </div>
     </div>
+  </div>
 
     <!-- Intro -->
     <section class="section section-tight">
@@ -129,7 +141,7 @@
         <div class="intro-split-head">
           <h2 class="h-lg">Middle Floor- Store Room (Barthog)</h2>
         </div>
-        <div class="intro-split-body intro-split-three">
+        <div class="intro-split-body intro-split-single">
           <p class="lede">The Barthog has two rooms, which are used for storing agricultural products and other
             household articles that are not used daily. If the family is large, the rooms may also be used for sleeping
             and eating. The rooms on this floor are usually dark, making them ideal places for children to play
@@ -185,36 +197,6 @@
       </div>
     </section>
 
-    <!-- Middle floor gallery -->
-    <section class="section">
-      <div class="wrap">
-        <div class="gallery-box" data-title="The Middle Floor">
-          <div class="modal-media treasure-slider gallery-slider" role="region" aria-roledescription="carousel"
-            aria-label="Photos of the middle floor of the manor">
-            <ul class="slider-track" tabindex="0">
-              <li class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3"><img
-                  src="assets/image/DSC_0066.JPG"
-                  alt="Tiered wooden roof and rammed-earth tower of the Folk Heritage building" loading="lazy"></li>
-              <li class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3"><img
-                  src="assets/image/treasures/web/types-of-ara-container.jpg"
-                  alt="Wine and spirit containers from the museum collection: Palang, Jandom and Ara-rou"
-                  loading="lazy"></li>
-              <li class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3"><img
-                  src="assets/image/treasures/web/img-4253-1.jpg" alt="Traditional hanging balance with a counterweight"
-                  loading="lazy"></li>
-            </ul>
-            <button type="button" class="slider-btn slider-prev" aria-label="Previous photo"><span
-                aria-hidden="true">&lsaquo;</span></button>
-            <button type="button" class="slider-btn slider-next" aria-label="Next photo"><span
-                aria-hidden="true">&rsaquo;</span></button>
-            <p class="slider-count" aria-live="polite">1 / 3</p>
-            <div class="slider-dots"><button type="button" class="slider-dot" aria-label="Show photo 1"></button><button
-                type="button" class="slider-dot" aria-label="Show photo 2"></button><button type="button"
-                class="slider-dot" aria-label="Show photo 3"></button></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- Floor-to-floor navigation -->
     <section class="section text-center">
@@ -272,7 +254,7 @@
 
       <div class="footer-bar">
         <div class="footer-legal">
-          <span>&copy; 2026 Folk Heritage. All rights reserved.</span>
+          <span>&copy; 2026 Folk Heritage Museum. All rights reserved.</span>
           <span class="footer-credit">Website Designed and Developed by <a href="https://abit.bt" target="_blank"
               rel="noopener">aBit Private Limited</a></span>
         </div>
@@ -283,7 +265,7 @@
   </footer>
 
   <script src="script.js?v=9"></script>
-  <script src="treasures-slider.js?v=3" defer></script>
+  <script src="treasures-slider.js?v=4" defer></script>
 </body>
 
 </html>

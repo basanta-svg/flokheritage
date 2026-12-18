@@ -6,8 +6,10 @@
 <title>Entrance — Inside the Manor — Folk Heritage</title>
 <meta name="description" content="The entrance of the Folk Heritage manor, a hearth of daily incense, a water-propelled stone mill, a water-driven prayer wheel and the Fortress of the Subterranean Beings, Kawajangsa, Thimphu.">
 <link rel="icon" type="image/png" href="assets/image/site%20icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Yeseva+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=103">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=125">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -108,11 +110,24 @@
     <p class="lede" style="margin-top: 24px;">First impressions, the stone-paved courtyard and timber facade that set the tone for everything inside.</p>
   </header>
 
-  <!-- Hero image, framed like the Middle Floor page -->
+  <!-- Photo gallery -->
   <div class="wrap">
-    <figure class="floor-hero frame-img">
-      <img src="assets/image/Entrance.jpg" alt="Entrance of the Folk Heritage manor" loading="lazy">
-    </figure>
+    <div class="gallery-box floor-hero-gallery" data-title="The Entrance">
+      <div class="modal-media treasure-slider gallery-slider" role="region" aria-roledescription="carousel" aria-label="Photos of the entrance of the manor">
+        <ul class="slider-track" tabindex="0">
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img src="assets/image/Entrance.jpg" alt="Entrance" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img src="assets/image/DSC07975.JPG" alt="Entrance" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img src="assets/image/Courtyard.jpg" alt="Entrance" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img src="assets/image/Natural_Dyeing3.jpg" alt="Entrance" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img src="assets/image/Cooking2_.jpg" alt="Entrance" loading="lazy"></li>
+          <li class="slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img src="assets/image/Zaw2_.jpg" alt="Entrance" loading="lazy"></li>
+        </ul>
+        <button type="button" class="slider-btn slider-prev" aria-label="Previous photo"><span aria-hidden="true">&lsaquo;</span></button>
+        <button type="button" class="slider-btn slider-next" aria-label="Next photo"><span aria-hidden="true">&rsaquo;</span></button>
+        <p class="slider-count" aria-live="polite">1 / 6</p>
+        <div class="slider-dots"><button type="button" class="slider-dot" aria-label="Show photo 1"></button><button type="button" class="slider-dot" aria-label="Show photo 2"></button><button type="button" class="slider-dot" aria-label="Show photo 3"></button><button type="button" class="slider-dot" aria-label="Show photo 4"></button><button type="button" class="slider-dot" aria-label="Show photo 5"></button><button type="button" class="slider-dot" aria-label="Show photo 6"></button></div>
+      </div>
+    </div>
   </div>
 
   <!-- Intro -->
@@ -130,25 +145,6 @@
 
   <hr class="hairline wrap">
 
-  <!-- Entrance gallery -->
-  <section class="section">
-    <div class="wrap">
-      <div class="gallery-box" data-title="The Entrance">
-        <div class="modal-media treasure-slider gallery-slider" role="region" aria-roledescription="carousel" aria-label="Photos of the entrance of the manor">
-          <ul class="slider-track" tabindex="0">
-            <li class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4"><img src="assets/image/DSC07975.JPG" alt="Wooden upper storey and rammed-earth tower of the Folk Heritage building, seen through pine trees" loading="lazy"></li>
-            <li class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4"><img src="assets/image/DSC_0062.JPG" alt="Heritage house with a stone-walled courtyard and prayer flag pole" loading="lazy"></li>
-            <li class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4"><img src="assets/image/DSC_0066.JPG" alt="Pine shingle roof with stones weighting the laths, Folk Heritage building" loading="lazy"></li>
-            <li class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4"><img src="assets/image/DSC08031.JPG" alt="Carved timber balcony and shuttered windows on the upper storey" loading="lazy"></li>
-          </ul>
-          <button type="button" class="slider-btn slider-prev" aria-label="Previous photo"><span aria-hidden="true">&lsaquo;</span></button>
-          <button type="button" class="slider-btn slider-next" aria-label="Next photo"><span aria-hidden="true">&rsaquo;</span></button>
-          <p class="slider-count" aria-live="polite">1 / 4</p>
-          <div class="slider-dots"><button type="button" class="slider-dot" aria-label="Show photo 1"></button><button type="button" class="slider-dot" aria-label="Show photo 2"></button><button type="button" class="slider-dot" aria-label="Show photo 3"></button><button type="button" class="slider-dot" aria-label="Show photo 4"></button></div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- Floor-to-floor navigation -->
   <section class="section text-center">
@@ -205,7 +201,7 @@
 
     <div class="footer-bar">
       <div class="footer-legal">
-        <span>&copy; 2026 Folk Heritage. All rights reserved.</span>
+        <span>&copy; 2026 Folk Heritage Museum. All rights reserved.</span>
         <span class="footer-credit">Website Designed and Developed by <a href="https://abit.bt" target="_blank" rel="noopener">aBit Private Limited</a></span>
       </div>
       <span class="footer-clock">Kawajangsa &rarr; <span id="footerTime">00:00:00</span></span>
@@ -215,6 +211,6 @@
 </footer>
 
 <script src="script.js?v=9"></script>
-<script src="treasures-slider.js?v=3" defer></script>
+<script src="treasures-slider.js?v=4" defer></script>
 </body>
 </html>
